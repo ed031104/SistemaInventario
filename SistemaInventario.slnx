@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Application/Application.csproj" Id="9d3d3d29-0068-47f7-8e5a-dd6e2bc05165" />
+  <Project Path="ControllerInversion/ControllerInversion.csproj" Id="88baeb46-02cd-4d48-9b73-a7b740d4031e" />
+  <Project Path="Domain/Domain.csproj" Id="d08bc3a0-a98e-44e6-8f14-e81b448619fe" />
+  <Project Path="Infraestructure/Infraestructure.csproj" Id="16725c6a-5ecf-4b6c-b622-4c71ff5cddff" />
+  <Project Path="SistemaInventario.Tests/SistemaInventario.Tests.csproj" Id="c076a8f4-febe-4769-b5b5-7b702fa609b7" />
+  <Project Path="SistemaInventario/SistemaInventario.csproj" Id="e7eb9b26-529e-4b6b-aa09-952abe333bb7" />
+</Solution>

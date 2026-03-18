@@ -1,0 +1,14 @@
+C:\Users\Fredd\source\repos\SistemaInventario\Application\bin\Debug\Application.dll
+C:\Users\Fredd\source\repos\SistemaInventario\Application\bin\Debug\Application.pdb
+C:\Users\Fredd\source\repos\SistemaInventario\Application\bin\Debug\Domain.dll
+C:\Users\Fredd\source\repos\SistemaInventario\Application\bin\Debug\Infraestructure.dll
+C:\Users\Fredd\source\repos\SistemaInventario\Application\bin\Debug\EntityFramework.dll
+C:\Users\Fredd\source\repos\SistemaInventario\Application\bin\Debug\Domain.pdb
+C:\Users\Fredd\source\repos\SistemaInventario\Application\bin\Debug\Infraestructure.pdb
+C:\Users\Fredd\source\repos\SistemaInventario\Application\bin\Debug\Infraestructure.dll.config
+C:\Users\Fredd\source\repos\SistemaInventario\Application\bin\Debug\EntityFramework.xml
+C:\Users\Fredd\source\repos\SistemaInventario\Application\obj\Debug\Application.csproj.AssemblyReference.cache
+C:\Users\Fredd\source\repos\SistemaInventario\Application\obj\Debug\Application.csproj.CoreCompileInputs.cache
+C:\Users\Fredd\source\repos\SistemaInventario\Application\obj\Debug\Applicat.44B5EDA2.Up2Date
+C:\Users\Fredd\source\repos\SistemaInventario\Application\obj\Debug\Application.dll
+C:\Users\Fredd\source\repos\SistemaInventario\Application\obj\Debug\Application.pdb
